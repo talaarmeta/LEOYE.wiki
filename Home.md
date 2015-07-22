@@ -9,8 +9,7 @@ El lenguaje
 Concepto de lenguaje: como los sonidos articulados y no articulados que emplea el hombre para comunicarse, y la lengua como el conjunto de signos lingüísticos empleados por el hombre para comunicarse, en una comunidad.
 A continuación mediante el siguiente video analizaremos cada uno de los tipos de lenguaje que existen y sus funciones.
 Con el siguiente video que se te proyecta realiza la siguiente actividad:
-Por medio de dibujos o recortes elabora un mapa mental de las características y funciones del lenguaje.
+Por medio de dibujos o recortes **elabora de manera individual en una hoja de máquina **un mapa mental de las características y funciones del lenguaje.
 Posteriormente escribe una conclusión de 5 renglones. Para ver el video da clik  derecho en las palabras lenguaje y funciones.
 
  [el lenguaje y funciones](https://www.youtube.com/watch?v=vGThUpi898w)
-
