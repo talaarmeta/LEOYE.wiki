@@ -79,10 +79,9 @@ agente de tránsito, indicando alto
  g) _____________ La palabra ¡vaso!
 
 3.-Ejercicio
-Utiliza un cuento corto y cambiarlo para que incluya imágenes utilizando el proceso de la comunicación y tipos de lenguaje. Donde el docente comienza con esta actividad y los alumnos participan con un renglón. Pagina recomendada ![](http://www.cuentoscortos.com/)
+Utiliza un cuento corto y cambiarlo para que incluya imágenes utilizando el proceso de la comunicación y tipos de lenguaje. Donde el docente comienza con esta actividad y los alumnos participan con un renglón. Pagina recomendada ![]http://www.cuentoscortos.com/cuentos-clasicos/el-patito-feo
  ejemplo
 El Patito Feo
 
 Todos esperaban en la ![](http://a1.mzstatic.com/us/r30/Purple/v4/e5/01/88/e50188c5-6d51-7704-70d3-eef51b64688e/screen568x568.jpeg)..........................
-
 
