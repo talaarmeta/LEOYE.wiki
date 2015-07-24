@@ -52,7 +52,7 @@ Entonces tenemos que el lenguaje es un sistema de comunicación que se construye
 El lenguaje que se utiliza en el manejo de las computadoras.
 
 _**4. Docente: Explica  las definiciones de lengua, lenguaje y habla. Además de los tipos de lenguaje y sus respectivos ejemplos de : kinésico, proxémico, icónico, fonético. Mediante el siguiente video.**_
-_**![]www.youtube.com/watch?v=vGThUpi898w
+_**!https://www.youtube.com/watch?v=vGThUpi898w
 _**Alumno: Elabora en la wiki el concepto de cada uno y anota ejemplos de los tipos de lenguaje que visualiza en el video.**_
 _**El docente pide a los alumnos que realicen los ejercicios presentados en esta pagina para su revisión y realicen retroalimentacion entre ellos mismos. **_
 
