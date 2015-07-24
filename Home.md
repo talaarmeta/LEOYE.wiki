@@ -31,8 +31,11 @@ Columna 6: Contexto
 El trabajo se sube a la pagina y posteriormente se realizan comentarios por los alumnos y docente. (Retroalimentación)
 
 _**El docente explica el siguiente tema y el alumno toma notas en su cuaderno de lo mas importante, luego lo presenta en clase a su docente para su revisión.**_
+
 1.2.1 LENGUAJE, LENGUA Y HABLA
+
 1.2.1 Tipos de lenguaje
+
 **El docente integra a los alumnos en equipo de 5 integrantes cada uno para realizar una investigación en internet de los tipos de lenguaje que existen con: su concepto y ejemplo. Como conocimientos previos del tema.**
 
 4. Docente: Explica  las definiciones de lengua, lenguaje y habla. Además de los tipos de lenguaje y sus respectivos ejemplos de : kinésico, proxémico, icónico, fonético.
